@@ -1,0 +1,49 @@
+Create a signup flow where clicking “Start Learning” sends a 6-digit verification code to the user’s email. Show a glassmorphism modal with blurred background for entering the code, including auto-focus inputs and a resend option. After successful verification, redirect the user to a personalized dashboard.
+
+Allow users to optionally select one or more courses during signup and choose their level (Beginner, Intermediate, Advanced). Display content based on selected courses and level. Let users update both in the Profile section anytime.
+
+Add a motivational quote section that auto-rotates every 10 seconds with smooth fade animation and no repeated quotes per session.
+
+Ensure the UI is modern, responsive, and smooth.
+
+🔹 Technical Developer Prompt
+
+Implement an email verification system triggered when the user clicks “Start Learning”:
+
+Generate and send a 6-digit OTP via email (expire in 5–10 minutes).
+
+Display a glassmorphism modal overlay with blurred background.
+
+Include:
+
+6 auto-advancing input fields
+
+Auto-submit when filled
+
+Resend OTP (30s cooldown)
+
+Error handling for invalid/expired codes
+
+On success, activate account and redirect to dashboard.
+
+Signup must include:
+
+Optional multi-course selection (stored in user profile)
+
+Level selection: Beginner / Intermediate / Advanced
+
+Conditional content rendering based on selected level
+
+Ability to update courses and level in Profile settings
+
+Add a quote component:
+
+Rotates every 10 seconds
+
+Uses fade transition animation
+
+Prevents repetition within session
+
+Pauses on user interaction
+
+Ensure clean state management, proper validation, and responsive UX.
