@@ -1,4 +1,4 @@
-#BRAIN-STACK
+#BRAIN-STARK
 
 # Quick Start Guide - Brain Stark
 
