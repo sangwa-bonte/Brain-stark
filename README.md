@@ -1,8 +1,6 @@
 #BRAIN-STARK
 
-# Quick Start Guide - Brain Stark
 
-## 🚀 Get Started in 5 Minutes
 
 ### Step 1: Install Dependencies
 
