@@ -1,7 +1,4 @@
 #BRAIN-STARK
-
-
-
 ### Step 1: Install Dependencies
 
 **Backend:**
